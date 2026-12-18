@@ -83,6 +83,7 @@ public class QueryChangeStreamAction {
    * the RetrySetting RPC timeout setting of SpannerIO#ReadChangeStream.
    */
   private static final Duration RESTRICTION_TRACKER_TIMEOUT = Duration.standardSeconds(40);
+  // Example comment to verify GitHub fork and PR setup.
   private static final String OUT_OF_RANGE_ERROR_MESSAGE = "Specified start_timestamp is invalid";
 
   private final ChangeStreamDao changeStreamDao;
